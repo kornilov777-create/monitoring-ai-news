@@ -1,6 +1,69 @@
 [
   {
+    "id": 136,
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "author": "Rebecca Bellan",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-30T15:59:45"
+  },
+  {
+    "id": 137,
+    "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+    "author": "Kate Park",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-30T15:45:19"
+  },
+  {
+    "id": 138,
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "author": "Sarah Perez",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-30T15:05:53"
+  },
+  {
+    "id": 139,
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+    "author": "Marina Temkin",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-30T14:23:06"
+  },
+  {
+    "id": 140,
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+    "author": "Marina Temkin",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-30T14:11:43"
+  },
+  {
+    "id": 141,
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed a",
+    "author": "Lauren Forristal",
+    "source": "TechCrunch AI",
+    "published_at": "2026-11-30T13:47:50"
+  },
+  {
     "id": 126,
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
+    "author": "Greater Zurich Area",
+    "source": "MIT Technology Review",
+    "published_at": "2026-11-30T13:00:00"
+  },
+  {
+    "id": 127,
     "title": "AI learns from us. How can we learn from AI?",
     "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
     "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
@@ -18,7 +81,7 @@
     "published_at": "2026-11-30T05:00:00"
   },
   {
-    "id": 136,
+    "id": 142,
     "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
     "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
@@ -27,7 +90,7 @@
     "published_at": "2026-11-29T21:54:57"
   },
   {
-    "id": 137,
+    "id": 143,
     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
     "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
     "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
@@ -36,7 +99,7 @@
     "published_at": "2026-11-29T21:29:31"
   },
   {
-    "id": 138,
+    "id": 144,
     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
     "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
@@ -45,7 +108,7 @@
     "published_at": "2026-11-29T15:36:00"
   },
   {
-    "id": 139,
+    "id": 145,
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
@@ -54,7 +117,7 @@
     "published_at": "2026-11-28T20:45:00"
   },
   {
-    "id": 140,
+    "id": 146,
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -63,7 +126,7 @@
     "published_at": "2026-11-28T17:46:47"
   },
   {
-    "id": 141,
+    "id": 147,
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
@@ -72,7 +135,7 @@
     "published_at": "2026-11-28T14:00:00"
   },
   {
-    "id": 142,
+    "id": 148,
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -81,7 +144,7 @@
     "published_at": "2026-11-26T20:03:54"
   },
   {
-    "id": 143,
+    "id": 149,
     "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
     "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
@@ -90,7 +153,7 @@
     "published_at": "2026-11-26T16:00:00"
   },
   {
-    "id": 144,
+    "id": 150,
     "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
     "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
     "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
@@ -99,7 +162,7 @@
     "published_at": "2026-11-25T22:44:32"
   },
   {
-    "id": 145,
+    "id": 151,
     "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
     "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
     "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
@@ -108,7 +171,7 @@
     "published_at": "2026-11-25T20:03:27"
   },
   {
-    "id": 146,
+    "id": 152,
     "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
     "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
     "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
@@ -117,7 +180,7 @@
     "published_at": "2026-11-25T19:54:57"
   },
   {
-    "id": 147,
+    "id": 153,
     "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
     "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
     "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
@@ -126,7 +189,7 @@
     "published_at": "2026-11-25T19:44:24"
   },
   {
-    "id": 148,
+    "id": 154,
     "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
     "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
     "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
@@ -135,7 +198,7 @@
     "published_at": "2026-11-25T18:11:46"
   },
   {
-    "id": 149,
+    "id": 155,
     "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
     "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
     "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
@@ -144,67 +207,13 @@
     "published_at": "2026-11-25T17:35:58"
   },
   {
-    "id": 150,
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-    "summary": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck.",
-    "author": "Theresa Loconsolo, Rebecca Bellan",
-    "source": "TechCrunch AI",
-    "published_at": "2026-11-25T15:41:43"
-  },
-  {
-    "id": 151,
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-    "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-    "author": "Lauren Forristal",
-    "source": "TechCrunch AI",
-    "published_at": "2026-11-25T14:10:18"
-  },
-  {
-    "id": 152,
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-    "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-    "author": "Tim Fernholz",
-    "source": "TechCrunch AI",
-    "published_at": "2026-11-25T13:00:00"
-  },
-  {
-    "id": 127,
+    "id": 128,
     "title": "AI is straining America’s open records systems",
     "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
     "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1",
     "author": "Matthew King",
     "source": "MIT Technology Review",
     "published_at": "2026-11-25T10:00:00"
-  },
-  {
-    "id": 153,
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the",
-    "author": "Connie Loizos",
-    "source": "TechCrunch AI",
-    "published_at": "2026-11-25T00:12:02"
-  },
-  {
-    "id": 154,
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-    "author": "Kirsten Korosec",
-    "source": "TechCrunch AI",
-    "published_at": "2026-11-24T22:27:52"
-  },
-  {
-    "id": 155,
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-    "author": "Lucas Ropek",
-    "source": "TechCrunch AI",
-    "published_at": "2026-11-24T21:48:27"
   },
   {
     "id": 77,
@@ -279,7 +288,7 @@
     "published_at": "2026-11-23T21:15:00"
   },
   {
-    "id": 128,
+    "id": 129,
     "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
     "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we app",
@@ -342,7 +351,7 @@
     "published_at": "2026-11-20T20:00:00"
   },
   {
-    "id": 129,
+    "id": 130,
     "title": "The most misunderstood graph in AI just got a major update",
     "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
     "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time",
@@ -459,7 +468,7 @@
     "published_at": "2026-11-18T19:00:00"
   },
   {
-    "id": 130,
+    "id": 131,
     "title": "The AI Hype Index: AI is everywhere",
     "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
     "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to",
@@ -468,7 +477,7 @@
     "published_at": "2026-11-18T14:42:44"
   },
   {
-    "id": 131,
+    "id": 132,
     "title": "This smell startup says its AI nose is as good as a human’s",
     "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
     "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup",
@@ -567,7 +576,7 @@
     "published_at": "2026-11-17T17:45:00"
   },
   {
-    "id": 132,
+    "id": 133,
     "title": "Research Reports",
     "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
     "summary": "To access a report, click on the corresponding image below.",
@@ -630,7 +639,7 @@
     "published_at": "2026-11-17T00:00:00"
   },
   {
-    "id": 133,
+    "id": 134,
     "title": "The open-source movement wants Jensen Huang back",
     "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signatories, including El",
@@ -657,22 +666,13 @@
     "published_at": "2026-11-16T17:00:00"
   },
   {
-    "id": 134,
+    "id": 135,
     "title": "Building trustworthy AI by fencing it in, not predicting it",
     "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
     "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had t",
     "author": "Sudhi Sinha",
     "source": "MIT Technology Review",
     "published_at": "2026-11-16T16:04:28"
-  },
-  {
-    "id": 135,
-    "title": "Building AI that can work across the enterprise",
-    "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-    "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a de",
-    "author": "MIT Technology Review Insights",
-    "source": "MIT Technology Review",
-    "published_at": "2026-11-16T13:00:00"
   },
   {
     "id": 32,
