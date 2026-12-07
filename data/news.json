@@ -1,5 +1,14 @@
 [
   {
+    "id": 126,
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
+    "author": "James O'Donnell",
+    "source": "MIT Technology Review",
+    "published_at": "2026-12-07T18:28:21"
+  },
+  {
     "id": 136,
     "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
@@ -28,16 +37,16 @@
   },
   {
     "id": 138,
-    "title": "Cohere updates its open-source transcription model, launches a nano version",
+    "title": "Cohere updates its open source transcription model, launches a nano version",
     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
     "author": "Ivan Mehta",
     "source": "TechCrunch AI",
     "published_at": "2026-12-07T14:00:00"
   },
   {
     "id": 139,
-    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
     "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
     "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
     "author": "Lucas Ropek",
@@ -45,7 +54,7 @@
     "published_at": "2026-12-07T13:00:00"
   },
   {
-    "id": 126,
+    "id": 127,
     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
@@ -252,7 +261,7 @@
     "published_at": "2026-12-03T14:00:00"
   },
   {
-    "id": 127,
+    "id": 128,
     "title": "Rethinking governance for AI at scale",
     "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
     "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
@@ -261,7 +270,7 @@
     "published_at": "2026-12-03T14:00:00"
   },
   {
-    "id": 128,
+    "id": 129,
     "title": "Building for two complementary modes of AI work",
     "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
     "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
@@ -378,7 +387,7 @@
     "published_at": "2026-12-01T16:30:00"
   },
   {
-    "id": 129,
+    "id": 130,
     "title": "Building the next cognitive network",
     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
@@ -387,7 +396,7 @@
     "published_at": "2026-12-01T15:00:00"
   },
   {
-    "id": 130,
+    "id": 131,
     "title": "Securing the enterprise with AI detection and response",
     "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
     "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
@@ -396,7 +405,7 @@
     "published_at": "2026-12-01T13:00:00"
   },
   {
-    "id": 131,
+    "id": 132,
     "title": "Raising the stakes for enterprise networks with AI modernization",
     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
     "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
@@ -405,7 +414,7 @@
     "published_at": "2026-12-01T12:00:00"
   },
   {
-    "id": 132,
+    "id": 133,
     "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
     "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
@@ -423,7 +432,7 @@
     "published_at": "2026-11-30T21:00:00"
   },
   {
-    "id": 133,
+    "id": 134,
     "title": "AI has helped crack the No. 1 problem in math. What now?",
     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most",
@@ -432,22 +441,13 @@
     "published_at": "2026-11-30T18:19:07"
   },
   {
-    "id": 134,
+    "id": 135,
     "title": "Here’s what you need to know about AI’s potential threat to encryption",
     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
     "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
     "author": "Amit Katwala",
     "source": "MIT Technology Review",
     "published_at": "2026-11-30T16:40:30"
-  },
-  {
-    "id": 135,
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
-    "author": "Greater Zurich Area",
-    "source": "MIT Technology Review",
-    "published_at": "2026-11-30T13:00:00"
   },
   {
     "id": 15,
