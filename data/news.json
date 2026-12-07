@@ -1,5 +1,50 @@
 [
   {
+    "id": 136,
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "author": "Anthony Ha, Rebecca Bellan",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T15:47:33"
+  },
+  {
+    "id": 137,
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "author": "Ivan Mehta",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T14:09:15"
+  },
+  {
+    "id": 76,
+    "title": "What does it mean to be a scientist in a world with AI?",
+    "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+    "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+    "author": "Adam Zewe | MIT News",
+    "source": "MIT News AI",
+    "published_at": "2026-12-07T14:00:00"
+  },
+  {
+    "id": 138,
+    "title": "Cohere updates its open-source transcription model, launches a nano version",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+    "author": "Ivan Mehta",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T14:00:00"
+  },
+  {
+    "id": 139,
+    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "author": "Lucas Ropek",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T13:00:00"
+  },
+  {
     "id": 126,
     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
@@ -9,7 +54,7 @@
     "published_at": "2026-12-07T11:21:08"
   },
   {
-    "id": 136,
+    "id": 140,
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
@@ -18,7 +63,7 @@
     "published_at": "2026-12-06T21:42:49"
   },
   {
-    "id": 137,
+    "id": 141,
     "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
     "summary": "This was probably inevitable.",
@@ -27,7 +72,7 @@
     "published_at": "2026-12-06T21:03:40"
   },
   {
-    "id": 138,
+    "id": 142,
     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
     "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
@@ -36,7 +81,7 @@
     "published_at": "2026-12-06T20:29:22"
   },
   {
-    "id": 139,
+    "id": 143,
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
@@ -45,7 +90,7 @@
     "published_at": "2026-12-06T16:32:36"
   },
   {
-    "id": 140,
+    "id": 144,
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -54,7 +99,7 @@
     "published_at": "2026-12-05T20:22:40"
   },
   {
-    "id": 141,
+    "id": 145,
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
@@ -63,7 +108,7 @@
     "published_at": "2026-12-05T18:51:03"
   },
   {
-    "id": 142,
+    "id": 146,
     "title": "Jensen Huang does not recall",
     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
@@ -81,7 +126,7 @@
     "published_at": "2026-12-05T09:00:00"
   },
   {
-    "id": 143,
+    "id": 147,
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
@@ -90,7 +135,7 @@
     "published_at": "2026-12-05T01:29:08"
   },
   {
-    "id": 144,
+    "id": 148,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
@@ -99,7 +144,7 @@
     "published_at": "2026-12-05T00:14:47"
   },
   {
-    "id": 145,
+    "id": 149,
     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
@@ -108,7 +153,7 @@
     "published_at": "2026-12-04T22:07:35"
   },
   {
-    "id": 146,
+    "id": 150,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
@@ -117,7 +162,7 @@
     "published_at": "2026-12-04T21:02:42"
   },
   {
-    "id": 147,
+    "id": 151,
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
@@ -135,7 +180,7 @@
     "published_at": "2026-12-04T16:00:00"
   },
   {
-    "id": 148,
+    "id": 152,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
@@ -144,7 +189,7 @@
     "published_at": "2026-12-04T13:00:00"
   },
   {
-    "id": 149,
+    "id": 153,
     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
@@ -153,7 +198,7 @@
     "published_at": "2026-12-04T00:35:52"
   },
   {
-    "id": 150,
+    "id": 154,
     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
     "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
@@ -171,7 +216,7 @@
     "published_at": "2026-12-04T00:00:00"
   },
   {
-    "id": 151,
+    "id": 155,
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
@@ -180,7 +225,7 @@
     "published_at": "2026-12-03T22:22:38"
   },
   {
-    "id": 76,
+    "id": 77,
     "title": "Could AI be used to predict pregnancy complications?",
     "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
     "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
@@ -189,49 +234,13 @@
     "published_at": "2026-12-03T22:00:00"
   },
   {
-    "id": 77,
+    "id": 78,
     "title": "Seeing the future with enterprise AI",
     "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
     "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
     "author": "Cara Giaimo | MIT Laboratory for Information and Decision Systems",
     "source": "MIT News AI",
     "published_at": "2026-12-03T21:35:00"
-  },
-  {
-    "id": 152,
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "author": "Tim Fernholz",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-03T19:59:55"
-  },
-  {
-    "id": 153,
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "author": "Amanda Silberling",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-03T19:52:11"
-  },
-  {
-    "id": 154,
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "author": "Amanda Silberling",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-03T17:36:34"
-  },
-  {
-    "id": 155,
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-    "author": "Rebecca Bellan",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-03T16:40:08"
   },
   {
     "id": 5,
@@ -342,7 +351,7 @@
     "published_at": "2026-12-02T00:00:00"
   },
   {
-    "id": 78,
+    "id": 79,
     "title": "Children, AI, and chatbots",
     "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
     "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
@@ -351,7 +360,7 @@
     "published_at": "2026-12-01T22:00:00"
   },
   {
-    "id": 79,
+    "id": 80,
     "title": "A new form of memory helps robots learn complex skills",
     "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
     "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
@@ -405,7 +414,7 @@
     "published_at": "2026-12-01T10:25:16"
   },
   {
-    "id": 80,
+    "id": 81,
     "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
     "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
     "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
@@ -450,7 +459,7 @@
     "published_at": "2026-11-30T08:00:00"
   },
   {
-    "id": 81,
+    "id": 82,
     "title": "A new model helps AI and humans team up effectively",
     "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
     "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
@@ -477,7 +486,7 @@
     "published_at": "2026-11-30T00:00:00"
   },
   {
-    "id": 82,
+    "id": 83,
     "title": "Agentic system personalizes physical controls to help users “DJ their art”",
     "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
     "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
@@ -540,7 +549,7 @@
     "published_at": "2026-11-23T21:20:00"
   },
   {
-    "id": 83,
+    "id": 84,
     "title": "Many languages, one common neural code",
     "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
     "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
@@ -567,7 +576,7 @@
     "published_at": "2026-11-23T08:00:00"
   },
   {
-    "id": 84,
+    "id": 85,
     "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
     "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
     "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
@@ -585,7 +594,7 @@
     "published_at": "2026-11-22T00:00:00"
   },
   {
-    "id": 85,
+    "id": 86,
     "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
     "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
     "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
@@ -594,7 +603,7 @@
     "published_at": "2026-11-20T21:00:00"
   },
   {
-    "id": 86,
+    "id": 87,
     "title": "New approach enables physically consistent AI models of chaotic systems",
     "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
     "summary": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
@@ -603,7 +612,7 @@
     "published_at": "2026-11-20T20:00:00"
   },
   {
-    "id": 87,
+    "id": 88,
     "title": "Following the “mathocalypse,” mathematicians consider the future",
     "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
     "summary": "A panel discussion at MIT explored AI’s implications for mathematical discovery and the people who make it their profession.",
@@ -639,7 +648,7 @@
     "published_at": "2026-11-20T00:00:00"
   },
   {
-    "id": 88,
+    "id": 89,
     "title": "AI helps researchers investigate how thousands of medical studies share code",
     "url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
     "summary": "An MIT and Dana-Farber Institute-led team used large language models to examine nearly 4,000 studies and hundreds of code repositories, revealing gaps in the information needed to scrutinize and reuse published research.",
@@ -648,7 +657,7 @@
     "published_at": "2026-11-19T22:15:00"
   },
   {
-    "id": 89,
+    "id": 90,
     "title": "Study reveals data centers’ long-distance damage to air quality",
     "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
     "summary": "Researchers find air pollution from data center electricity use can affect communities far from the facilities, with some of the highest impacts in the Midwest.",
@@ -702,7 +711,7 @@
     "published_at": "2026-11-19T00:00:00"
   },
   {
-    "id": 90,
+    "id": 91,
     "title": "This featherweight, flying robot carries its own sensors and computers",
     "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
     "summary": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
@@ -756,7 +765,7 @@
     "published_at": "2026-11-18T06:00:00"
   },
   {
-    "id": 91,
+    "id": 92,
     "title": "Helping AI text detectors keep up with changing conditions",
     "url": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
     "summary": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human.",
@@ -783,7 +792,7 @@
     "published_at": "2026-11-18T00:00:00"
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "Putting a spotlight on AI, society, and humanity",
     "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
     "summary": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
@@ -810,7 +819,7 @@
     "published_at": "2026-11-17T08:00:00"
   },
   {
-    "id": 93,
+    "id": 94,
     "title": "Q&A: Why building math muscles remains important in the AI era",
     "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
     "summary": "Assistant Professor John Urschel explains why learning the fundamental skills of mathematics is still essential despite the evolution of AI tools.",
@@ -819,7 +828,7 @@
     "published_at": "2026-11-17T05:00:00"
   },
   {
-    "id": 94,
+    "id": 95,
     "title": "Learning the language of machine learning",
     "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
     "summary": "By studying the computational foundations of language learning, Associate Professor Jacob Andreas builds intelligent systems that can communicate effectively with humans.",
@@ -891,7 +900,7 @@
     "published_at": "2026-11-16T09:30:00"
   },
   {
-    "id": 95,
+    "id": 96,
     "title": "New AI “copilot” helps engineers design better structures",
     "url": "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
     "summary": "The system asks humans for feedback to increase trust in machine-generated designs for buildings and bridges.",
@@ -900,7 +909,7 @@
     "published_at": "2026-11-13T05:00:00"
   },
   {
-    "id": 96,
+    "id": 97,
     "title": "Helping robots fit into the human workplace",
     "url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
     "summary": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
@@ -909,7 +918,7 @@
     "published_at": "2026-11-13T05:00:00"
   },
   {
-    "id": 97,
+    "id": 98,
     "title": "Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards",
     "url": "https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112",
     "summary": "A secure operating system, a quantum microsystem platform, and a 5G interference-canceling algorithm are named among the year's most significant innovations.",
@@ -918,7 +927,7 @@
     "published_at": "2026-11-12T21:15:00"
   },
   {
-    "id": 98,
+    "id": 99,
     "title": "New research could lead to faster, trustworthy AI models for climate prediction",
     "url": "https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112",
     "summary": "MIT scientists developed a training method to generate models that simulate the effects of human activities on climate much more quickly than other approaches.",
@@ -927,7 +936,7 @@
     "published_at": "2026-11-12T05:00:00"
   },
   {
-    "id": 99,
+    "id": 100,
     "title": "MIT-led team receives funding to develop next-generation alternatives to modern weed killers",
     "url": "https://news.mit.edu/2026/mit-led-team-receives-funding-next-generation-alternatives-modern-weed-killers-1110",
     "summary": "With up to $53 million from ARPA-H, the researchers will use AI to generate safer herbicides that reduce dependence on imports and improve the security of the U.S. food supply.",
@@ -936,7 +945,7 @@
     "published_at": "2026-11-10T05:00:00"
   },
   {
-    "id": 100,
+    "id": 101,
     "title": "A single AI model simulates the behavior of many substances, from sliding sand to folding proteins",
     "url": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
     "summary": "By learning how matter moves, the WorldParticle system could assist with developing soft robots, medicines, and more.",
@@ -945,7 +954,7 @@
     "published_at": "2026-11-09T05:00:00"
   },
   {
-    "id": 101,
+    "id": 102,
     "title": "AI-assisted learning platform helps robots reason beyond literal commands",
     "url": "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
     "summary": "The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots.",
@@ -954,7 +963,7 @@
     "published_at": "2026-11-09T05:00:00"
   },
   {
-    "id": 102,
+    "id": 103,
     "title": "How to predict the behavior of molecules from scant data",
     "url": "https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106",
     "summary": "A machine-learning approach called CheMeleon provides a practical way to develop new drugs or other molecules with much less detailed, expensive experimentation.",
@@ -963,7 +972,7 @@
     "published_at": "2026-11-06T19:00:00"
   },
   {
-    "id": 103,
+    "id": 104,
     "title": "Clearing up a robot’s fuzzy memory",
     "url": "https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105",
     "summary": "A new system identifies and corrects unreliable object descriptions stored in a robot’s memory, improving the robot’s ability to interact with its environment.",
@@ -972,7 +981,7 @@
     "published_at": "2026-11-05T05:00:00"
   },
   {
-    "id": 104,
+    "id": 105,
     "title": "Building connections across the research infrastructure",
     "url": "https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
     "summary": "MIT.nano and the Northeast Microelectronics Coalition gathered facility leaders and technology professionals from across the nation to explore ways to make shared-access facilities more connected.",
@@ -981,7 +990,7 @@
     "published_at": "2026-11-03T19:30:00"
   },
   {
-    "id": 105,
+    "id": 106,
     "title": "Powering up for a pivotal moment",
     "url": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
     "summary": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
@@ -990,7 +999,7 @@
     "published_at": "2026-11-02T19:55:00"
   },
   {
-    "id": 106,
+    "id": 107,
     "title": "Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery",
     "url": "https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102",
     "summary": "The MIT professors collaborated to identify the first AI-discovered antibiotic, a scientific breakthrough that is widely recognized as a milestone in AI-driven drug discovery.",
@@ -999,7 +1008,7 @@
     "published_at": "2026-11-02T05:35:00"
   },
   {
-    "id": 107,
+    "id": 108,
     "title": "MIT affiliates named 2026 Schmidt Sciences AI2050 Fellows",
     "url": "https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030",
     "summary": "Five MIT faculty members and two additional alumni are honored with fellowships to advance research on beneficial AI.",
@@ -1008,7 +1017,7 @@
     "published_at": "2026-10-30T20:15:00"
   },
   {
-    "id": 108,
+    "id": 109,
     "title": "Q&A: Hey AI, who should I vote for this year?",
     "url": "https://news.mit.edu/2026/qa-hey-ai-who-should-i-vote-for-this-year-1030",
     "summary": "MIT professors Adam Berinsky and Chara Podimata discuss a new project to track how AI chatbots are responding to questions about the 2026 U.S. midterm elections.",
@@ -1017,7 +1026,7 @@
     "published_at": "2026-10-30T19:00:00"
   },
   {
-    "id": 109,
+    "id": 110,
     "title": "3 Questions: Why infrastructure is entering a defining era",
     "url": "https://news.mit.edu/2026/3-questions-why-infrastructure-is-entering-defining-era-1028",
     "summary": "Professor Ali Jadbabaie describes how AI, digital transformation, climate change, and complex geopolitics are forcing engineers and policymakers to rethink how infrastructure is designed, built, and managed.",
@@ -1026,7 +1035,7 @@
     "published_at": "2026-10-28T16:00:00"
   },
   {
-    "id": 110,
+    "id": 111,
     "title": "Making machines that can listen",
     "url": "https://news.mit.edu/2026/making-machines-that-can-listen-paris-smaragdis-1028",
     "summary": "Professor Paris Smaragdis develops computers with superhuman hearing for applications like speech recognition, music understanding, and environmental monitoring.",
@@ -1035,7 +1044,7 @@
     "published_at": "2026-10-28T04:00:00"
   },
   {
-    "id": 111,
+    "id": 112,
     "title": "Learner collaborates with MIT peers to develop book of AI insights",
     "url": "https://news.mit.edu/2026/learner-prabha-jha-collaborates-with-mit-peers-to-develop-book-of-ai-insights-1027",
     "summary": "Prabha Jha used her experience with MIT Open Learning’s program for senior executives to develop AI solutions for her employer, Verizon, and to write a book.",
@@ -1044,7 +1053,7 @@
     "published_at": "2026-10-27T20:55:00"
   },
   {
-    "id": 112,
+    "id": 113,
     "title": "At New York Climate Week 2026, MIT connects with a global network",
     "url": "https://news.mit.edu/2026/at-new-york-climate-week-mit-connects-global-network-1026",
     "summary": "A cross-section of the MIT community convened discussions on topics ranging from data centers and super pollutants to agriculture and education.",
@@ -1053,7 +1062,7 @@
     "published_at": "2026-10-26T19:00:00"
   },
   {
-    "id": 113,
+    "id": 114,
     "title": "At MIT, Martha Minow speaks on sustaining democracy, both by using and overcoming AI",
     "url": "https://news.mit.edu/2026/martha-minow-speaks-on-sustaining-democracy-using-overcoming-ai-1023",
     "summary": "In Compton Lecture, the distinguished legal scholar warns of potential “loss of the Enlightenment” while suggesting ways innovations can meet our civic and cultural needs.",
@@ -1062,7 +1071,7 @@
     "published_at": "2026-10-23T21:00:00"
   },
   {
-    "id": 114,
+    "id": 115,
     "title": "Reinforcing the value of human understanding at MIT",
     "url": "https://news.mit.edu/2026/reinforcing-value-of-human-understanding-at-mit-1023",
     "summary": "During the School of Humanities, Arts, and Social Sciences’ 75th Anniversary Symposium, President Sally Kornbluth said “MIT has never needed your particular insight and guidance more than we do now.”",
@@ -1071,7 +1080,7 @@
     "published_at": "2026-10-23T19:35:00"
   },
   {
-    "id": 115,
+    "id": 116,
     "title": "Q&A: How AI came to model the “messy” human mind",
     "url": "https://news.mit.edu/2026/qa-how-ai-came-to-model-messy-human-mind-1023",
     "summary": "Assistant Professor Benjamin Lindquist studies how engineers deliberately injected randomness into early AI, giving rise to deep-learning models that sometimes hallucinate.",
@@ -1080,7 +1089,7 @@
     "published_at": "2026-10-23T04:00:00"
   },
   {
-    "id": 116,
+    "id": 117,
     "title": "This design software reimagines everyday objects as self-aware devices",
     "url": "https://news.mit.edu/2026/design-software-reimagines-everyday-objects-as-self-aware-devices-1022",
     "summary": "“X-Hinges” helps design and 3D print items like lamps and gloves with an interactive twist: automatically embedded sensors that perceive and adaptively respond to human contact.",
@@ -1089,7 +1098,7 @@
     "published_at": "2026-10-22T20:45:00"
   },
   {
-    "id": 117,
+    "id": 118,
     "title": "Giving AI a “crystal clear” view of the materials world",
     "url": "https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018",
     "summary": "New research can help AI models understand crystalline materials in 3D and reason about their properties.",
@@ -1098,7 +1107,7 @@
     "published_at": "2026-10-18T04:00:00"
   },
   {
-    "id": 118,
+    "id": 119,
     "title": "Fostering community amid Kendall Square’s innovation",
     "url": "https://news.mit.edu/2026/fostering-community-amid-kendall-square-innovation-1016",
     "summary": "The 18th annual Kendall Square Association Annual Meeting explored how new technologies could be a force for shared prosperity in society.",
@@ -1107,7 +1116,7 @@
     "published_at": "2026-10-16T16:00:00"
   },
   {
-    "id": 119,
+    "id": 120,
     "title": "Q&A: The “collision” between AI, your brain, and society",
     "url": "https://news.mit.edu/2026/collision-between-ai-your-brain-and-society-eric-so-book-1015",
     "summary": "In a new book, Professor Eric So explores how the technology affects our thinking skills.",
@@ -1116,7 +1125,7 @@
     "published_at": "2026-10-15T04:00:00"
   },
   {
-    "id": 120,
+    "id": 121,
     "title": "Researchers improve weather forecasts looking two to six weeks out",
     "url": "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014",
     "summary": "A new machine-learning approach broke records for weather forecasting for an important time frame in emergency planning.",
@@ -1125,7 +1134,7 @@
     "published_at": "2026-10-14T15:00:00"
   },
   {
-    "id": 121,
+    "id": 122,
     "title": "Q&A: Building accountability behind our words — and AI’s — in civic conversations",
     "url": "https://news.mit.edu/2026/qa-building-accountability-behind-our-words-and-ai-civic-conversations-1013",
     "summary": "Professor Deb Roy contends there should be someone who is “answerable” for every piece of text in public life, no matter its origins.",
@@ -1134,7 +1143,7 @@
     "published_at": "2026-10-13T04:00:00"
   },
   {
-    "id": 122,
+    "id": 123,
     "title": "3 Questions: What is the best path forward for AI in academia?",
     "url": "https://news.mit.edu/2026/3-questions-best-path-forward-for-ai-academia-1008",
     "summary": "MIT Statistics and Data Science Center Director Alexander (Sasha) Rakhlin shares important considerations for departments and institutions.",
@@ -1143,7 +1152,7 @@
     "published_at": "2026-10-08T21:25:00"
   },
   {
-    "id": 123,
+    "id": 124,
     "title": "Using AI to mitigate the growing environmental threat of data centers",
     "url": "https://news.mit.edu/2026/mitigating-environmental-threat-of-data-centers-christina-delimitrou-1008",
     "summary": "By rethinking how large cloud computing systems operate, Associate Professor Christina Delimitrou seeks to make data centers more energy efficient.",
@@ -1152,22 +1161,13 @@
     "published_at": "2026-10-08T04:00:00"
   },
   {
-    "id": 124,
+    "id": 125,
     "title": "MIT announces the MIT for America initiative, to strengthen STEM education across the country",
     "url": "https://news.mit.edu/2026/mit-america-initiative-strengthens-stem-education-across-country-1006",
     "summary": "The effort aims to help U.S. learners from kindergarten to community college, with an emphasis on math, making, and the constructive use of AI.",
     "author": "Peter Dizikes | MIT News",
     "source": "MIT News AI",
     "published_at": "2026-10-06T15:00:00"
-  },
-  {
-    "id": 125,
-    "title": "3 Questions: A new resource to empower young entrepreneurs",
-    "url": "https://news.mit.edu/2026/3-questions-new-resource-empower-young-entrepreneurs-1002",
-    "summary": "Martin Trust Center Managing Director Bill Aulet introduces Dear Dreamer, a free platform for middle and high school students who want to learn about entrepreneurship.",
-    "author": "Zach Winn | MIT News",
-    "source": "MIT News AI",
-    "published_at": "2026-10-02T04:00:00"
   },
   {
     "id": 51,
