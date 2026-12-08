@@ -1,5 +1,32 @@
 [
   {
+    "id": 136,
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "author": "Lucas Ropek",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T23:21:34"
+  },
+  {
+    "id": 137,
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "author": "Tim Fernholz",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T21:23:35"
+  },
+  {
+    "id": 138,
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "author": "Ivan Mehta",
+    "source": "TechCrunch AI",
+    "published_at": "2026-12-07T20:00:00"
+  },
+  {
     "id": 126,
     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -9,8 +36,8 @@
     "published_at": "2026-12-07T18:28:21"
   },
   {
-    "id": 136,
-    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "id": 139,
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
     "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
     "author": "Anthony Ha, Rebecca Bellan",
@@ -18,7 +45,7 @@
     "published_at": "2026-12-07T15:47:33"
   },
   {
-    "id": 137,
+    "id": 140,
     "title": "Tesla, SpaceX call off merger over disagreements on valuation",
     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
     "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
@@ -36,7 +63,7 @@
     "published_at": "2026-12-07T14:00:00"
   },
   {
-    "id": 138,
+    "id": 141,
     "title": "Cohere updates its open source transcription model, launches a nano version",
     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
@@ -45,7 +72,7 @@
     "published_at": "2026-12-07T14:00:00"
   },
   {
-    "id": 139,
+    "id": 142,
     "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
     "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
     "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
@@ -63,7 +90,7 @@
     "published_at": "2026-12-07T11:21:08"
   },
   {
-    "id": 140,
+    "id": 143,
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
@@ -72,8 +99,8 @@
     "published_at": "2026-12-06T21:42:49"
   },
   {
-    "id": 141,
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "id": 144,
+    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
     "summary": "This was probably inevitable.",
     "author": "Anthony Ha",
@@ -81,7 +108,7 @@
     "published_at": "2026-12-06T21:03:40"
   },
   {
-    "id": 142,
+    "id": 145,
     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
     "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
@@ -90,16 +117,16 @@
     "published_at": "2026-12-06T20:29:22"
   },
   {
-    "id": 143,
+    "id": 146,
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
     "author": "Anthony Ha",
     "source": "TechCrunch AI",
     "published_at": "2026-12-06T16:32:36"
   },
   {
-    "id": 144,
+    "id": 147,
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -108,7 +135,7 @@
     "published_at": "2026-12-05T20:22:40"
   },
   {
-    "id": 145,
+    "id": 148,
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
@@ -117,7 +144,7 @@
     "published_at": "2026-12-05T18:51:03"
   },
   {
-    "id": 146,
+    "id": 149,
     "title": "Jensen Huang does not recall",
     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
@@ -135,7 +162,7 @@
     "published_at": "2026-12-05T09:00:00"
   },
   {
-    "id": 147,
+    "id": 150,
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
@@ -144,7 +171,7 @@
     "published_at": "2026-12-05T01:29:08"
   },
   {
-    "id": 148,
+    "id": 151,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
@@ -153,7 +180,7 @@
     "published_at": "2026-12-05T00:14:47"
   },
   {
-    "id": 149,
+    "id": 152,
     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
@@ -162,7 +189,7 @@
     "published_at": "2026-12-04T22:07:35"
   },
   {
-    "id": 150,
+    "id": 153,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
@@ -171,7 +198,7 @@
     "published_at": "2026-12-04T21:02:42"
   },
   {
-    "id": 151,
+    "id": 154,
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
@@ -189,31 +216,13 @@
     "published_at": "2026-12-04T16:00:00"
   },
   {
-    "id": 152,
+    "id": 155,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "author": "Aditya Mehta",
     "source": "TechCrunch AI",
     "published_at": "2026-12-04T13:00:00"
-  },
-  {
-    "id": 153,
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "author": "Rebecca Bellan",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-04T00:35:52"
-  },
-  {
-    "id": 154,
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "author": "Tim Fernholz",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-04T00:14:12"
   },
   {
     "id": 3,
@@ -223,15 +232,6 @@
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-12-04T00:00:00"
-  },
-  {
-    "id": 155,
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "author": "Jagmeet Singh",
-    "source": "TechCrunch AI",
-    "published_at": "2026-12-03T22:22:38"
   },
   {
     "id": 77,
@@ -514,18 +514,18 @@
   },
   {
     "id": 20,
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "summary": "",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00"
   },
   {
     "id": 21,
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "summary": "",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00"
@@ -676,24 +676,6 @@
   },
   {
     "id": 31,
-    "title": "Explore the Codex Security Plugin",
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-    "author": "",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00"
-  },
-  {
-    "id": 32,
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "author": "",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00"
-  },
-  {
-    "id": 33,
     "title": "See PR scans in action",
     "url": "https://openai.com/business/learn/pr-scans-demo",
     "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
@@ -702,10 +684,28 @@
     "published_at": "2026-11-19T00:00:00"
   },
   {
-    "id": 34,
+    "id": 32,
     "title": "Deploying Daybreak Red",
     "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "author": "",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00"
+  },
+  {
+    "id": 33,
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "author": "",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00"
+  },
+  {
+    "id": 34,
+    "title": "Explore the Codex Security Plugin",
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-19T00:00:00"
@@ -730,18 +730,18 @@
   },
   {
     "id": 36,
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-18T08:00:00"
   },
   {
     "id": 37,
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+    "title": "Research acceleration: The jagged frontier",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-18T08:00:00"
@@ -847,18 +847,18 @@
   },
   {
     "id": 45,
-    "title": "Astra for Law leads in legal intelligence",
-    "url": "https://openai.com/index/astra-law-6-2",
-    "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+    "title": "Introducing OpenAI for Chile",
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-17T00:00:00"
   },
   {
     "id": 46,
-    "title": "Introducing OpenAI for Chile",
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "title": "Astra for Law leads in legal intelligence",
+    "url": "https://openai.com/index/astra-law-6-2",
+    "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-11-17T00:00:00"
