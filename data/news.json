@@ -145,6 +145,15 @@
   },
   {
     "id": 4,
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+    "author": "",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T00:00:00"
+  },
+  {
+    "id": 5,
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
@@ -234,7 +243,7 @@
     "published_at": "2026-12-18T16:00:00"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "url": "https://openai.com/index/human-oversight-of-ai-research",
     "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
@@ -243,7 +252,7 @@
     "published_at": "2026-12-18T11:30:00"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "How we built Intelligent UI in ChatGPT",
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
     "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
@@ -252,7 +261,7 @@
     "published_at": "2026-12-18T08:00:00"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
     "url": "https://openai.com/index/introducing-gpt-live-1-2",
     "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
@@ -261,28 +270,19 @@
     "published_at": "2026-12-18T08:00:00"
   },
   {
-    "id": 8,
-    "title": "Market beyond your means",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
-    "author": "",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-18T00:00:00"
-  },
-  {
     "id": 9,
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-12-18T00:00:00"
   },
   {
     "id": 10,
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-12-18T00:00:00"
@@ -297,6 +297,15 @@
     "published_at": "2026-12-18T00:00:00"
   },
   {
+    "id": 12,
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+    "author": "",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00"
+  },
+  {
     "id": 77,
     "title": "To adapt an AI model to a small device, keep its training notes concise",
     "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
@@ -306,7 +315,7 @@
     "published_at": "2026-12-17T21:00:00"
   },
   {
-    "id": 12,
+    "id": 13,
     "title": "Global post-election report",
     "url": "https://openai.com/index/global-post-election-report",
     "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
@@ -324,7 +333,7 @@
     "published_at": "2026-12-17T09:40:09"
   },
   {
-    "id": 13,
+    "id": 14,
     "title": "PerfectTed is making AI everyone’s advantage",
     "url": "https://openai.com/business/customer-stories/perfectted",
     "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
@@ -360,7 +369,7 @@
     "published_at": "2026-12-16T13:00:00"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "How Deutsche Telekom turns conversation into connection",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
@@ -369,7 +378,7 @@
     "published_at": "2026-12-16T00:00:00"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "How Brex is testing Daybreak to speed up security reviews",
     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
@@ -378,19 +387,19 @@
     "published_at": "2026-12-16T00:00:00"
   },
   {
-    "id": 16,
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+    "id": 17,
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-12-15T18:00:00"
   },
   {
-    "id": 17,
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+    "id": 18,
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-12-15T18:00:00"
@@ -405,7 +414,7 @@
     "published_at": "2026-12-15T08:24:23"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "How Meesho lets AI clear low-risk pull requests",
     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
@@ -414,7 +423,7 @@
     "published_at": "2026-12-15T08:00:00"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "AI use is accelerating. So is the gap between companies.",
     "url": "https://openai.com/index/enterprise-ai-in-2027",
     "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
@@ -423,7 +432,7 @@
     "published_at": "2026-12-15T06:00:00"
   },
   {
-    "id": 20,
+    "id": 21,
     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
     "url": "https://openai.com/index/norad-tracks-santa-2026",
     "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
@@ -441,7 +450,7 @@
     "published_at": "2026-12-14T18:07:49"
   },
   {
-    "id": 21,
+    "id": 22,
     "title": "Meet Skydive",
     "url": "https://openai.com/index/meet-skydive",
     "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
@@ -450,7 +459,7 @@
     "published_at": "2026-12-14T18:00:00"
   },
   {
-    "id": 23,
+    "id": 24,
     "title": "Is insurance the answer?",
     "url": "https://openai.com/index/is-insurance-the-answer",
     "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
@@ -468,7 +477,7 @@
     "published_at": "2026-12-14T18:00:00"
   },
   {
-    "id": 22,
+    "id": 23,
     "title": "Preserving human understanding in the age of superintelligence",
     "url": "https://openai.com/index/preserving-human-understanding",
     "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
@@ -486,15 +495,6 @@
     "published_at": "2026-12-14T10:00:00"
   },
   {
-    "id": 24,
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "summary": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
-    "author": "",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-14T00:00:00"
-  },
-  {
     "id": 25,
     "title": "How teams across MIXI build software with Codex",
     "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -505,6 +505,15 @@
   },
   {
     "id": 26,
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "summary": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
+    "author": "",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-14T00:00:00"
+  },
+  {
+    "id": 27,
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
@@ -513,7 +522,7 @@
     "published_at": "2026-12-14T00:00:00"
   },
   {
-    "id": 27,
+    "id": 28,
     "title": "Introducing GPT‑6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
     "summary": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
@@ -531,7 +540,7 @@
     "published_at": "2026-12-11T18:23:07"
   },
   {
-    "id": 28,
+    "id": 29,
     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "summary": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
@@ -540,7 +549,7 @@
     "published_at": "2026-12-11T00:00:00"
   },
   {
-    "id": 29,
+    "id": 30,
     "title": "Investing in San Francisco",
     "url": "https://openai.com/index/investing-in-san-francisco-housing",
     "summary": "<p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p>",
@@ -549,7 +558,7 @@
     "published_at": "2026-12-10T15:00:00"
   },
   {
-    "id": 30,
+    "id": 31,
     "title": "Honoring human rights defenders",
     "url": "https://openai.com/index/honoring-human-rights-defenders",
     "summary": "<p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p>",
@@ -558,7 +567,7 @@
     "published_at": "2026-12-10T14:00:00"
   },
   {
-    "id": 31,
+    "id": 32,
     "title": "Additional privacy information for Australian users",
     "url": "https://openai.com/policies/au-privacy-information",
     "summary": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>",
@@ -567,7 +576,7 @@
     "published_at": "2026-12-10T12:00:00"
   },
   {
-    "id": 32,
+    "id": 33,
     "title": "Reconstructing molecular structures with AI",
     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "summary": "<p>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p>",
@@ -585,7 +594,7 @@
     "published_at": "2026-12-10T05:00:00"
   },
   {
-    "id": 33,
+    "id": 34,
     "title": "Firmware Vulnerability Research With Codex",
     "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
     "summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.</p>",
@@ -612,7 +621,7 @@
     "published_at": "2026-12-09T19:20:00"
   },
   {
-    "id": 34,
+    "id": 35,
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
     "summary": "<p>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</p>",
@@ -630,7 +639,7 @@
     "published_at": "2026-12-09T16:25:00"
   },
   {
-    "id": 35,
+    "id": 36,
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "summary": "<p>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p>",
@@ -666,7 +675,7 @@
     "published_at": "2026-12-09T10:00:00"
   },
   {
-    "id": 36,
+    "id": 37,
     "title": "How much water and electricity does AI use?",
     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "summary": "<p>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</p>",
@@ -693,7 +702,7 @@
     "published_at": "2026-12-08T21:50:00"
   },
   {
-    "id": 37,
+    "id": 38,
     "title": "Scaling a coordinated response to critical vulnerabilities",
     "url": "https://openai.com/index/vulnerability-response-with-ai",
     "summary": "<p>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p>",
@@ -702,7 +711,7 @@
     "published_at": "2026-12-08T18:00:00"
   },
   {
-    "id": 38,
+    "id": 39,
     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "summary": "<p>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</p>",
@@ -711,7 +720,7 @@
     "published_at": "2026-12-08T08:00:00"
   },
   {
-    "id": 39,
+    "id": 40,
     "title": "Millennium expands access to OpenAI models and expertise",
     "url": "https://openai.com/index/millennium-expands-openai-access",
     "summary": "<p>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</p>",
@@ -729,7 +738,7 @@
     "published_at": "2026-12-07T14:00:00"
   },
   {
-    "id": 40,
+    "id": 41,
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "summary": "<p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p>",
@@ -738,7 +747,7 @@
     "published_at": "2026-12-05T09:00:00"
   },
   {
-    "id": 41,
+    "id": 42,
     "title": "Expanding AI access for California’s public servants",
     "url": "https://openai.com/index/expanding-ai-access-california-government",
     "summary": "<p>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</p>",
@@ -747,7 +756,7 @@
     "published_at": "2026-12-04T16:00:00"
   },
   {
-    "id": 42,
+    "id": 43,
     "title": "Sierra completes 3 months of work in 2 days with Codex",
     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "summary": "<p>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</p>",
@@ -774,7 +783,7 @@
     "published_at": "2026-12-03T21:35:00"
   },
   {
-    "id": 44,
+    "id": 45,
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "url": "https://openai.com/business/customer-stories/intuit",
     "summary": "<p>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</p>",
@@ -783,7 +792,7 @@
     "published_at": "2026-12-03T14:00:00"
   },
   {
-    "id": 43,
+    "id": 44,
     "title": "How we measure alignment",
     "url": "https://openai.com/index/how-we-measure-alignment",
     "summary": "<p>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</p>",
@@ -792,7 +801,7 @@
     "published_at": "2026-12-03T12:00:00"
   },
   {
-    "id": 45,
+    "id": 46,
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
     "url": "https://openai.com/business/customer-stories/pillsbury",
     "summary": "<p>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</p>",
@@ -801,7 +810,7 @@
     "published_at": "2026-12-03T08:00:00"
   },
   {
-    "id": 46,
+    "id": 47,
     "title": "The demand for frontier intelligence",
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "summary": "<p>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</p>",
@@ -810,7 +819,7 @@
     "published_at": "2026-12-02T20:00:00"
   },
   {
-    "id": 47,
+    "id": 48,
     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
     "url": "https://openai.com/business/customer-stories/leave-a-nest",
     "summary": "<p>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</p>",
@@ -819,7 +828,7 @@
     "published_at": "2026-12-02T20:00:00"
   },
   {
-    "id": 49,
+    "id": 50,
     "title": "Joint statement on transition to post-quantum cryptography",
     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "summary": "<p>Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</p>",
@@ -828,22 +837,13 @@
     "published_at": "2026-12-02T08:00:00"
   },
   {
-    "id": 48,
+    "id": 49,
     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
     "summary": "<p>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</p>",
     "author": "",
     "source": "OpenAI Blog",
     "published_at": "2026-12-02T01:05:00"
-  },
-  {
-    "id": 50,
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "url": "https://openai.com/business/customer-stories/godaddy",
-    "summary": "<p>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</p>",
-    "author": "",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00"
   },
   {
     "id": 90,
