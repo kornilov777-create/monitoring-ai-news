@@ -1,5 +1,23 @@
 [
   {
+    "id": 76,
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+    "author": "Zach Winn | MIT News",
+    "source": "MIT News AI",
+    "published_at": "2026-12-22T10:00:00"
+  },
+  {
+    "id": 126,
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
+    "author": "Daniel Grushkin",
+    "source": "MIT Technology Review",
+    "published_at": "2026-12-22T10:00:00"
+  },
+  {
     "id": 136,
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -36,7 +54,7 @@
     "published_at": "2026-12-21T19:30:00"
   },
   {
-    "id": 126,
+    "id": 127,
     "title": "Why biologists sense an AI reckoning ahead",
     "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
@@ -234,7 +252,7 @@
     "published_at": "2026-12-18T22:19:44"
   },
   {
-    "id": 76,
+    "id": 77,
     "title": "Concerto Biosciences is tapping into the power of microbial communities",
     "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
     "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
@@ -306,7 +324,7 @@
     "published_at": "2026-12-18T00:00:00"
   },
   {
-    "id": 77,
+    "id": 78,
     "title": "To adapt an AI model to a small device, keep its training notes concise",
     "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
     "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
@@ -324,7 +342,7 @@
     "published_at": "2026-12-17T17:00:00"
   },
   {
-    "id": 127,
+    "id": 128,
     "title": "These 10 charts show what changed in AI in 2026",
     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
@@ -342,7 +360,7 @@
     "published_at": "2026-12-17T00:00:00"
   },
   {
-    "id": 128,
+    "id": 129,
     "title": "Bots have taken over the internet. The data confirms it",
     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
@@ -351,7 +369,7 @@
     "published_at": "2026-12-16T14:00:00"
   },
   {
-    "id": 129,
+    "id": 130,
     "title": "Modernizing enterprise infrastructure for AI",
     "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
     "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
@@ -360,7 +378,7 @@
     "published_at": "2026-12-16T13:30:00"
   },
   {
-    "id": 130,
+    "id": 131,
     "title": "Making data security an advantage in the AI era",
     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
     "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
@@ -405,7 +423,7 @@
     "published_at": "2026-12-15T18:00:00"
   },
   {
-    "id": 131,
+    "id": 132,
     "title": "AI taught robots to think. Now they need to learn to move.",
     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
@@ -441,7 +459,7 @@
     "published_at": "2026-12-14T20:00:00"
   },
   {
-    "id": 132,
+    "id": 133,
     "title": "We might be easier to clone than we think",
     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
@@ -468,7 +486,7 @@
     "published_at": "2026-12-14T18:00:00"
   },
   {
-    "id": 78,
+    "id": 79,
     "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
     "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
     "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
@@ -486,7 +504,7 @@
     "published_at": "2026-12-14T12:00:00"
   },
   {
-    "id": 133,
+    "id": 134,
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
     "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
@@ -531,7 +549,7 @@
     "published_at": "2026-12-11T19:00:00"
   },
   {
-    "id": 134,
+    "id": 135,
     "title": "Why dim software factories are the way forward",
     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
@@ -585,7 +603,7 @@
     "published_at": "2026-12-10T08:00:00"
   },
   {
-    "id": 79,
+    "id": 80,
     "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
     "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
     "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
@@ -603,7 +621,7 @@
     "published_at": "2026-12-10T00:00:00"
   },
   {
-    "id": 80,
+    "id": 81,
     "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
     "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
     "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
@@ -612,7 +630,7 @@
     "published_at": "2026-12-09T22:15:00"
   },
   {
-    "id": 81,
+    "id": 82,
     "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
     "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
     "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
@@ -630,7 +648,7 @@
     "published_at": "2026-12-09T18:00:00"
   },
   {
-    "id": 82,
+    "id": 83,
     "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
     "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
     "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
@@ -648,16 +666,7 @@
     "published_at": "2026-12-09T16:00:00"
   },
   {
-    "id": 135,
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
-    "author": "Amit Katwala",
-    "source": "MIT Technology Review",
-    "published_at": "2026-12-09T14:54:05"
-  },
-  {
-    "id": 83,
+    "id": 84,
     "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
     "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
     "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
@@ -666,7 +675,7 @@
     "published_at": "2026-12-09T11:30:00"
   },
   {
-    "id": 84,
+    "id": 85,
     "title": "A better way to identify unknown molecules",
     "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
     "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
@@ -684,7 +693,7 @@
     "published_at": "2026-12-09T09:00:00"
   },
   {
-    "id": 85,
+    "id": 86,
     "title": "Designing deep-learning models that require less memory and power when deployed",
     "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
     "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
@@ -693,7 +702,7 @@
     "published_at": "2026-12-09T05:00:00"
   },
   {
-    "id": 86,
+    "id": 87,
     "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
     "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
     "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
@@ -729,7 +738,7 @@
     "published_at": "2026-12-08T05:00:00"
   },
   {
-    "id": 87,
+    "id": 88,
     "title": "What does it mean to be a scientist in a world with AI?",
     "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
     "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
@@ -765,7 +774,7 @@
     "published_at": "2026-12-04T00:00:00"
   },
   {
-    "id": 88,
+    "id": 89,
     "title": "Could AI be used to predict pregnancy complications?",
     "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
     "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
@@ -774,7 +783,7 @@
     "published_at": "2026-12-03T22:00:00"
   },
   {
-    "id": 89,
+    "id": 90,
     "title": "Seeing the future with enterprise AI",
     "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
     "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
@@ -846,7 +855,7 @@
     "published_at": "2026-12-02T01:05:00"
   },
   {
-    "id": 90,
+    "id": 91,
     "title": "Children, AI, and chatbots",
     "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
     "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
@@ -855,7 +864,7 @@
     "published_at": "2026-12-01T22:00:00"
   },
   {
-    "id": 91,
+    "id": 92,
     "title": "A new form of memory helps robots learn complex skills",
     "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
     "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
@@ -864,7 +873,7 @@
     "published_at": "2026-12-01T21:35:00"
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
     "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
     "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
@@ -873,7 +882,7 @@
     "published_at": "2026-11-30T21:00:00"
   },
   {
-    "id": 93,
+    "id": 94,
     "title": "A new model helps AI and humans team up effectively",
     "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
     "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
@@ -882,7 +891,7 @@
     "published_at": "2026-11-30T05:00:00"
   },
   {
-    "id": 94,
+    "id": 95,
     "title": "Agentic system personalizes physical controls to help users “DJ their art”",
     "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
     "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
@@ -891,7 +900,7 @@
     "published_at": "2026-11-24T19:30:00"
   },
   {
-    "id": 95,
+    "id": 96,
     "title": "Many languages, one common neural code",
     "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
     "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
@@ -900,7 +909,7 @@
     "published_at": "2026-11-23T21:15:00"
   },
   {
-    "id": 96,
+    "id": 97,
     "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
     "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
     "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
@@ -909,7 +918,7 @@
     "published_at": "2026-11-23T05:00:00"
   },
   {
-    "id": 97,
+    "id": 98,
     "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
     "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
     "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
@@ -918,7 +927,7 @@
     "published_at": "2026-11-20T21:00:00"
   },
   {
-    "id": 98,
+    "id": 99,
     "title": "New approach enables physically consistent AI models of chaotic systems",
     "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
     "summary": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
@@ -927,7 +936,7 @@
     "published_at": "2026-11-20T20:00:00"
   },
   {
-    "id": 99,
+    "id": 100,
     "title": "Following the “mathocalypse,” mathematicians consider the future",
     "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
     "summary": "A panel discussion at MIT explored AI’s implications for mathematical discovery and the people who make it their profession.",
@@ -936,7 +945,7 @@
     "published_at": "2026-11-20T15:20:00"
   },
   {
-    "id": 100,
+    "id": 101,
     "title": "AI helps researchers investigate how thousands of medical studies share code",
     "url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
     "summary": "An MIT and Dana-Farber Institute-led team used large language models to examine nearly 4,000 studies and hundreds of code repositories, revealing gaps in the information needed to scrutinize and reuse published research.",
@@ -945,7 +954,7 @@
     "published_at": "2026-11-19T22:15:00"
   },
   {
-    "id": 101,
+    "id": 102,
     "title": "Study reveals data centers’ long-distance damage to air quality",
     "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
     "summary": "Researchers find air pollution from data center electricity use can affect communities far from the facilities, with some of the highest impacts in the Midwest.",
@@ -954,7 +963,7 @@
     "published_at": "2026-11-19T14:00:00"
   },
   {
-    "id": 102,
+    "id": 103,
     "title": "This featherweight, flying robot carries its own sensors and computers",
     "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
     "summary": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
@@ -963,7 +972,7 @@
     "published_at": "2026-11-18T19:00:00"
   },
   {
-    "id": 103,
+    "id": 104,
     "title": "Helping AI text detectors keep up with changing conditions",
     "url": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
     "summary": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human.",
@@ -972,7 +981,7 @@
     "published_at": "2026-11-18T05:00:00"
   },
   {
-    "id": 104,
+    "id": 105,
     "title": "Putting a spotlight on AI, society, and humanity",
     "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
     "summary": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
@@ -981,7 +990,7 @@
     "published_at": "2026-11-17T20:40:00"
   },
   {
-    "id": 105,
+    "id": 106,
     "title": "Q&A: Why building math muscles remains important in the AI era",
     "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
     "summary": "Assistant Professor John Urschel explains why learning the fundamental skills of mathematics is still essential despite the evolution of AI tools.",
@@ -990,7 +999,7 @@
     "published_at": "2026-11-17T05:00:00"
   },
   {
-    "id": 106,
+    "id": 107,
     "title": "Learning the language of machine learning",
     "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
     "summary": "By studying the computational foundations of language learning, Associate Professor Jacob Andreas builds intelligent systems that can communicate effectively with humans.",
@@ -999,7 +1008,7 @@
     "published_at": "2026-11-17T05:00:00"
   },
   {
-    "id": 107,
+    "id": 108,
     "title": "New AI “copilot” helps engineers design better structures",
     "url": "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
     "summary": "The system asks humans for feedback to increase trust in machine-generated designs for buildings and bridges.",
@@ -1008,7 +1017,7 @@
     "published_at": "2026-11-13T05:00:00"
   },
   {
-    "id": 108,
+    "id": 109,
     "title": "Helping robots fit into the human workplace",
     "url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
     "summary": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
@@ -1017,7 +1026,7 @@
     "published_at": "2026-11-13T05:00:00"
   },
   {
-    "id": 109,
+    "id": 110,
     "title": "Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards",
     "url": "https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112",
     "summary": "A secure operating system, a quantum microsystem platform, and a 5G interference-canceling algorithm are named among the year's most significant innovations.",
@@ -1026,7 +1035,7 @@
     "published_at": "2026-11-12T21:15:00"
   },
   {
-    "id": 110,
+    "id": 111,
     "title": "New research could lead to faster, trustworthy AI models for climate prediction",
     "url": "https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112",
     "summary": "MIT scientists developed a training method to generate models that simulate the effects of human activities on climate much more quickly than other approaches.",
@@ -1035,7 +1044,7 @@
     "published_at": "2026-11-12T05:00:00"
   },
   {
-    "id": 111,
+    "id": 112,
     "title": "MIT-led team receives funding to develop next-generation alternatives to modern weed killers",
     "url": "https://news.mit.edu/2026/mit-led-team-receives-funding-next-generation-alternatives-modern-weed-killers-1110",
     "summary": "With up to $53 million from ARPA-H, the researchers will use AI to generate safer herbicides that reduce dependence on imports and improve the security of the U.S. food supply.",
@@ -1044,7 +1053,7 @@
     "published_at": "2026-11-10T05:00:00"
   },
   {
-    "id": 112,
+    "id": 113,
     "title": "A single AI model simulates the behavior of many substances, from sliding sand to folding proteins",
     "url": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
     "summary": "By learning how matter moves, the WorldParticle system could assist with developing soft robots, medicines, and more.",
@@ -1053,7 +1062,7 @@
     "published_at": "2026-11-09T05:00:00"
   },
   {
-    "id": 113,
+    "id": 114,
     "title": "AI-assisted learning platform helps robots reason beyond literal commands",
     "url": "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
     "summary": "The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots.",
@@ -1062,7 +1071,7 @@
     "published_at": "2026-11-09T05:00:00"
   },
   {
-    "id": 114,
+    "id": 115,
     "title": "How to predict the behavior of molecules from scant data",
     "url": "https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106",
     "summary": "A machine-learning approach called CheMeleon provides a practical way to develop new drugs or other molecules with much less detailed, expensive experimentation.",
@@ -1071,22 +1080,13 @@
     "published_at": "2026-11-06T19:00:00"
   },
   {
-    "id": 115,
+    "id": 116,
     "title": "Clearing up a robot’s fuzzy memory",
     "url": "https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105",
     "summary": "A new system identifies and corrects unreliable object descriptions stored in a robot’s memory, improving the robot’s ability to interact with its environment.",
     "author": "Adam Zewe | MIT News",
     "source": "MIT News AI",
     "published_at": "2026-11-05T05:00:00"
-  },
-  {
-    "id": 116,
-    "title": "Building connections across the research infrastructure",
-    "url": "https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
-    "summary": "MIT.nano and the Northeast Microelectronics Coalition gathered facility leaders and technology professionals from across the nation to explore ways to make shared-access facilities more connected.",
-    "author": "MIT.nano",
-    "source": "MIT News AI",
-    "published_at": "2026-11-03T19:30:00"
   },
   {
     "id": 117,
